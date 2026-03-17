@@ -37,3 +37,14 @@ class ServicioCreate(ServicioBase):
 
 class ServicioResponse(ServicioBase):
     idservicio: int
+
+class OrdenServicioBase(BaseModel):
+    vehiculo_id: int
+    descripcion: str
+    costo: float
+
+class OrdenServicioCreate(OrdenServicioBase):
+    pass
+
+class OrdenServicioResponse(OrdenServicioBase):
+    id_orden: int
